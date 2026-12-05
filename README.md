@@ -4,7 +4,7 @@
 
 <p><img src="https://komarev.com/ghpvc/?username=lea147&label=Profile%20views&color=0e75b6&style=flat" alt="lea147"/></p>
 
-I'm Lea, I'm 19 years old and I'm a Computer Science student.
+I'm Lea, I'm 20 years old and I'm a Computer Science student.
 
 Visit my website to learn more about me and get in touch:
 
